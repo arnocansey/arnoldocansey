@@ -1,0 +1,46 @@
+ARNOLD OCANSEY
+Full Stack Developer and Graphic Designer
+Accra, Ghana
+Email: arnocansey1243@gmail.com
+GitHub: https://github.com/arnocansey
+
+PROFILE
+I design and build practical digital products with a focus on clean interfaces,
+reliable systems, and user-centered problem solving. My work spans frontend
+engineering, operational dashboards, product interfaces, and visual identity support.
+
+FOCUS AREAS
+- Full stack web application development
+- Dashboard and internal tool design
+- Responsive frontend architecture
+- Branding support and visual systems
+
+SELECTED PROJECTS
+- No Bed Syndrome Tracker
+  A healthcare bed-management platform focused on live ward visibility, transfer logic,
+  and safer patient movement between emergency and specialist units.
+
+- School Management System
+  A multi-tenant SaaS platform for school operations with modules for academics,
+  attendance, finance, analytics, and role-based administration.
+
+- Church Connect
+  A church community platform covering events, sermons, ministries, prayer requests,
+  member dashboards, and administrative coordination.
+
+- BiteHub
+  A multi-tenant food delivery ecosystem with backend services, an admin dashboard,
+  and separate apps for customers, vendors, and riders.
+
+CORE TOOLS
+- React
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Node.js
+- Express
+- PostgreSQL
+- Figma
+
+AVAILABILITY
+Open to freelance projects, collaborations, and engineering opportunities.

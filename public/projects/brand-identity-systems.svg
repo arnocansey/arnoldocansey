@@ -1,0 +1,22 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#120B0C"/>
+  <rect x="36" y="36" width="1128" height="648" rx="28" fill="url(#paint0_linear)"/>
+  <rect x="88" y="88" width="1024" height="544" rx="30" fill="#171012" stroke="#352127"/>
+  <circle cx="304" cy="278" r="118" fill="#F3E6D8"/>
+  <circle cx="304" cy="278" r="72" fill="#1B1215"/>
+  <rect x="486" y="156" width="534" height="88" rx="24" fill="#22171B"/>
+  <rect x="522" y="190" width="212" height="16" rx="8" fill="#F3E6D8"/>
+  <rect x="522" y="220" width="148" height="10" rx="5" fill="#9F868A"/>
+  <rect x="160" y="458" width="228" height="96" rx="24" fill="#22171B"/>
+  <rect x="428" y="458" width="228" height="96" rx="24" fill="#22171B"/>
+  <rect x="696" y="458" width="228" height="96" rx="24" fill="#22171B"/>
+  <rect x="964" y="458" width="72" height="96" rx="24" fill="#A855F7"/>
+  <path d="M554 362L652 288L748 362L652 436L554 362Z" fill="#F59E0B"/>
+  <path d="M766 362L864 288L962 362L864 436L766 362Z" fill="#F97316"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="82" y1="50" x2="1110" y2="666" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#26181C"/>
+      <stop offset="1" stop-color="#090607"/>
+    </linearGradient>
+  </defs>
+</svg>
